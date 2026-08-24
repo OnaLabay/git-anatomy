@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Git Anatomy — Complete Prototype</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="brand">
+      <div class="logo-wrap" title="Git Anatomy">
+        <svg class="logo-svg" viewBox="0 0 48 48" aria-label="Git Anatomy logo">
+          <path class="path-main" d="M8 34 H20 C25 34 26 29 26 25 V16"></path>
+          <path class="path-feature" d="M20 34 C24 34 29 34 32 31 C36 27 36 22 36 17"></path>
+          <circle class="dot-main" cx="8" cy="34" r="4.5"></circle>
+          <circle class="dot-main" cx="26" cy="16" r="4.5"></circle>
+          <circle class="dot-feature" cx="36" cy="17" r="4.5"></circle>
+          <circle class="dot-merge" cx="20" cy="34" r="4.5"></circle>
+        </svg>
+      </div>
+      <div class="brand-title">
+        <h1>Git Anatomy</h1>
+        <div class="micro">Visualize the history</div>
+        <div class="sub">Aprendé Git viendo cómo se transforma la historia del proyecto.</div>
+      </div>
+    </div>
+    <div class="badge">Complete Prototype · Visual Learning</div>
+  </div>
+
+  <div class="chapters" id="chapters"></div>
+
+  <section class="shell">
+    <div class="tabs" id="tabs"></div>
+    <div class="layout">
+      <aside class="left">
+        <span class="eyebrow" id="chapterLabel"></span>
+        <h2 id="title"></h2>
+        <p class="lead" id="lead"></p>
+
+        <div class="term" id="term"><span class="prompt">$</span><span id="command"></span></div>
+
+        <div class="important">
+          <small>IMPORTANTE</small>
+          <p id="important"></p>
+        </div>
+
+        <div class="controls">
+          <button class="btn" id="prev">← Anterior</button>
+          <button class="btn primary" id="replay">▶ Reproducir</button>
+          <button class="btn" id="next">Siguiente →</button>
+        </div>
+      </aside>
+
+      <main class="visual">
+        <div class="scene-title" id="sceneTitle"></div>
+        <div class="scene" id="scene"></div>
+        <div class="caption" id="caption"></div>
+      </main>
+    </div>
+  </section>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
